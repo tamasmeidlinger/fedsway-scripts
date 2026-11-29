@@ -21,4 +21,6 @@ pkill waybar
 waybar &
 disown
 
+swaymsg reload
+
 echo "02-dotfilllles setup success" >>"$LOG_FILE"

@@ -8,7 +8,10 @@ trap 'echo "--FAILED--: 00-essentials (line: $LINENO, exit: $?)" >> "$LOG_FILE"'
 
 sudo dnf upgrade --refresh
 
-sudo dnf install neovim git wofi
+sudo dnf install \
+  neovim git wofi papirus-icon-theme \
+  cascadia-fonts-all fontawesome-7-free-fonts \
+  golang
 
 git config --global init.defaultBranch main
 
