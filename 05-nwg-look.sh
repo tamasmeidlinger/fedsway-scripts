@@ -7,7 +7,7 @@ DOTFILES_DIR="$HOME/linux-dotfiles/sway-fedora"
 LOG_FILE="$HOME/setup.log"
 NWG_DIR="$HOME/nwg-look"
 
-trap 'echo "--FAILED--: 02-dotfiles (line: $LINENO, exit: $?)" >> "$LOG_FILE"' ERR
+trap 'echo "--FAILED--: 05-nwg-look (line: $LINENO, exit: $?)" >> "$LOG_FILE"' ERR
 
 mkdir -p "$NWG_DIR"
 
@@ -17,4 +17,4 @@ cd "$NWG_DIR"
 
 make build && sudo make install
 
-echo "02-dotfilllles setup success" >>"$LOG_FILE"
+echo "05-nwg-look setup success" >>"$LOG_FILE"

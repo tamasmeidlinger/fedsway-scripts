@@ -28,4 +28,4 @@ disown
 
 swaymsg reload
 
-echo "02-dotfilllles setup success" >>"$LOG_FILE"
+echo "02-dotfiles setup success" >>"$LOG_FILE"
