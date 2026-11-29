@@ -25,3 +25,5 @@
 
 1. Installed neovim, git
 2. Setup keyd
+
+## TESTED

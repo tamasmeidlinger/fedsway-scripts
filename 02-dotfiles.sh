@@ -6,7 +6,9 @@ CONFIG_DIR="$HOME/.config"
 DOTFILES_DIR="$HOME/linux-dotfiles/sway-fedora"
 LOG_FILE="$HOME/setup.log"
 
-trap 'echo "--FAILED--: keyd (line: $LINENO, exit: $?)" >> "$LOG_FILE"' ERR 
+trap 'echo "--FAILED--: 02-dotfiles (line: $LINENO, exit: $?)" >> "$LOG_FILE"' ERR
+
+git clone "git@github.com:tamasmeidlinger/linux-dotfiles.git" "$HOME/linux-dotfiles"
 
 cp -r "$DOTFILES_DIR/waybar" "$CONFIG_DIR"
 cp -r "$DOTFILES_DIR/foot" "$CONFIG_DIR"
@@ -15,3 +17,8 @@ cp -r "$DOTFILES_DIR/rofi" "$CONFIG_DIR"
 cp -r "$DOTFILES_DIR/wofi" "$CONFIG_DIR"
 cp -r "$DOTFILES_DIR/sway" "$CONFIG_DIR"
 
+pkill waybar
+waybar &
+disown
+
+echo "02-dotfilllles setup success" >>"$LOG_FILE"
