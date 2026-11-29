@@ -12,7 +12,7 @@ sudo dnf install \
   neovim git wofi papirus-icon-theme \
   cascadia-fonts-all fontawesome-7-free-fonts \
   golang zsh fzf adw-gtk3-theme \
-  gtk3-devel fd-find ripgrep
+  gtk3-devel fd-find ripgrep lazygit
 
 git config --global init.defaultBranch main
 
