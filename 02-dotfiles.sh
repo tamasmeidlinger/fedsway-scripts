@@ -8,7 +8,7 @@ LOG_FILE="$HOME/setup.log"
 
 trap 'echo "--FAILED--: 02-dotfiles (line: $LINENO, exit: $?)" >> "$LOG_FILE"' ERR
 
-git clone "git@github.com:tamasmeidlinger/linux-dotfiles.git" "$HOME/linux-dotfiles"
+git clone "https://github.com/tamasmeidlinger/linux-dotfiles.git" "$HOME/linux-dotfiles"
 
 cp -r "$DOTFILES_DIR/waybar" "$CONFIG_DIR"
 cp -r "$DOTFILES_DIR/foot" "$CONFIG_DIR"
