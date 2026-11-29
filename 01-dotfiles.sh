@@ -16,6 +16,11 @@ cp -r "$DOTFILES_DIR/dunst" "$CONFIG_DIR"
 cp -r "$DOTFILES_DIR/rofi" "$CONFIG_DIR"
 cp -r "$DOTFILES_DIR/wofi" "$CONFIG_DIR"
 cp -r "$DOTFILES_DIR/sway" "$CONFIG_DIR"
+cp -r "$DOTFILES_DIR/satty" "$CONFIG_DIR"
+cp -r "$DOTFILES_DIR/mpv" "$CONFIG_DIR"
+
+mkdir -p "$HOME/.local/bin/"
+cp "$DOTFILES_DIR/localbin"* "$HOME/.local/bin/"
 
 pkill waybar
 waybar &
