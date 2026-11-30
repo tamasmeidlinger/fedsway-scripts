@@ -5,6 +5,8 @@ set -e
 SCRIPTS_DEST="$HOME/fedsway-scripts"
 LOG_FILE="$HOME/setup.log"
 
+sudo dnf install git
+
 mkdir -p "$SCRIPTS_DEST"
 
 git clone https://github.com/tamasmeidlinger/fedsway-scripts.git "$SCRIPTS_DEST"
