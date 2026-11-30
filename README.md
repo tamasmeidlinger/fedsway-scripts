@@ -4,7 +4,7 @@
 - Vscode
 - Neovim better config
 
-# DONE
+# Done
 
 - Installed neovim, git
 - Setup keyd
@@ -22,7 +22,7 @@
 - wofi
 - sway
 
-# TESTED
+# Tested
 
 # Additional info
 
@@ -105,6 +105,12 @@ nmcli device wifi connect "SSID" password "PASSWORD"
 
 ```bash
 nmcli connection modify "<CONNECTION_NAME>" 802-11-wireless.band bg
+```
+
+To reset:
+
+```bash
+nmcli connection modify "<CONNECTION_NAME>" 802-11-wireless.band ""
 ```
 
 ### Bring connection up/down
