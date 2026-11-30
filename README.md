@@ -24,6 +24,22 @@
 
 # Tested
 
+- [x] 00-essentials
+- [ ] 01-dotfiles
+- [x] 02-keyd
+- [x] 03-background
+- [x] 04-neovim
+- [x] 05-nwg-look
+- [ ] 06-ohmyp10k-1
+- [x] 07-ohmyp10k-2
+- [ ] 08-sddm-theme
+
+# Problems
+
+- 01-dotfiles cp command syntax error FIXED - NOT tested in one go
+- 06-ohmyp10k-1 sets up ohmyzsh which sources the shell so it interrupts the rest.
+- 08-sddm-theme cp command syntax error FIXED - NOT tested in one go
+
 # Additional info
 
 ## Time/timezone not correct
