@@ -135,3 +135,9 @@ nmcli connection modify "<CONNECTION_NAME>" 802-11-wireless.band ""
 nmcli connection up "MyWifi"
 nmcli connection down "MyWifi"
 ```
+
+## Multimedia
+
+https://rpmfusion.org/Configuration
+
+https://rpmfusion.org/Howto/Multimedia
